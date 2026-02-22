@@ -1,0 +1,23 @@
+{
+  "name": [
+    "Laptop",
+    "Smartphone",
+    "Tablet",
+    "Monitor",
+    "Keyboard"
+  ],
+  "brand": [
+    "Dell",
+    "Samsung",
+    "Apple",
+    "LG",
+    "Logitech"
+  ],
+  "price": [
+    1200,
+    800,
+    600,
+    300,
+    50
+  ]
+}
